@@ -23,3 +23,6 @@ Thumbs.db
 .idea/
 .vscode/
 *.swp
+
+# Private tracking report, read only by local tooling (not published)
+.company/
